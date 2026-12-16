@@ -29,8 +29,8 @@ Given an egocentric RGB image and a task instruction, the Coordination-oriented 
 This repository provides the official **post-training code** for the Unitree G1 with **Dex3** or **Wuji Hand 2** hands. To adapt CHAMP to a new task, fine-tune the action expert on demonstrations and keep the vision-language model frozen.
 
 <p align="center">
-  <a href="https://huggingface.co/CHAMP-D/CHAMP/tree/main/dex3"><img src="docs/assets/dex3-1-pair.png" width="42%" alt="Left and right Dex3-1 hands — view the Dex3 checkpoint on Hugging Face"></a>&ensp;
-  <a href="https://huggingface.co/CHAMP-D/CHAMP/tree/main/wuji"><img src="docs/assets/wuji-hand-2-pair.png" width="42%" alt="Left and right Wuji Hand 2 hands — view the Wuji checkpoint on Hugging Face"></a>
+  <a href="https://huggingface.co/CHAMP-D/CHAMP/tree/main/dex3"><img src="docs/assets/dex3-1-pair.png" width="35%" alt="Left and right Dex3-1 hands — view the Dex3 checkpoint on Hugging Face"></a>&ensp;
+  <a href="https://huggingface.co/CHAMP-D/CHAMP/tree/main/wuji"><img src="docs/assets/wuji-hand-2-pair.png" width="35%" alt="Left and right Wuji Hand 2 hands — view the Wuji checkpoint on Hugging Face"></a>
 </p>
 
 ## Real-world Demos
