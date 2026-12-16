@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Local configuration and editor state
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+
+# Recordings, model weights and run artifacts
+/data/
+/weights/
+/runs/
+/outputs/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.parquet
+*.mp4
+*.tar*
+*.log
+events.out.tfevents.*

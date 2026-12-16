@@ -1,0 +1,16 @@
+{
+  "robot": "dex3",
+  "attention": "sdpa",
+  "seed": 20261012,
+  "batch_size": 16,
+  "workers": 4,
+  "steps": 20000,
+  "warmup": 1000,
+  "lr": 0.0001,
+  "save_every": 5000,
+  "validate_every": 1000,
+  "validation_batches": 8,
+  "spike_threshold": 500.0,
+  "max_skips": 200,
+  "max_consecutive_skips": 50
+}

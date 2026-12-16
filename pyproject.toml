@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "champ-posttrain"
+version = "0.1.0"
+description = "CHAMP whole-body policy post-training for Unitree G1"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "torch==2.7.0",
+  "torchvision==0.22.0",
+  "transformers==4.57.0",
+  "safetensors==0.6.2",
+  "qwen-vl-utils==0.0.14",
+  "numpy==1.26.4",
+  "Pillow==11.3.0",
+  "av==16.0.1",
+  "accelerate==1.7.0",
+]
+
+[project.scripts]
+champ-prepare = "champ.prepare:main"
+champ-train = "champ.train:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools]
+license-files = ["licenses/*.txt"]
+
+[tool.setuptools.package-data]
+champ = ["channels/*.json"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
