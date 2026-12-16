@@ -4,7 +4,7 @@
   "seed": 292285,
   "batch_size": 16,
   "workers": 8,
-  "steps": 80000,
+  "steps": 40000,
   "warmup": 1000,
   "lr": 0.0001,
   "save_every": 10000
