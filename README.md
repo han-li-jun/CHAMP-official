@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2611.30449"><img height="24" alt="arXiv 2611.30449" src="https://img.shields.io/badge/arXiv-2611.30449-B31B1B?style=flat&amp;logo=arxiv&amp;logoColor=white"></a>
   <a href="https://han-li-jun.github.io/CHAMP/"><img height="24" alt="Project Page" src="https://img.shields.io/badge/%F0%9F%8C%90-Project_Page-4285F4?style=flat"></a>
-  <a href="#checkpoints"><img height="24" alt="Hugging Face · Coming soon" src="https://img.shields.io/badge/Hugging_Face-Coming_soon-FFD21E?style=flat&amp;logo=huggingface"></a>
+  <a href="https://huggingface.co/CHAMP-D/CHAMP"><img height="24" alt="Hugging Face Models" src="https://img.shields.io/badge/Hugging_Face-Models-FFD21E?style=flat&amp;logo=huggingface"></a>
 </p>
 
 <p align="center">
@@ -67,7 +67,7 @@ The Wuji recipe uses FlashAttention 2. Install it after PyTorch with `python -m 
 
 ### Checkpoints
 
-**Hugging Face release coming soon.** Training requires a local copy of the CHAMP vision-language backbone and the action expert for your hand configuration. The training commands do not download weights.
+See [CHAMP-D/CHAMP on Hugging Face](https://huggingface.co/CHAMP-D/CHAMP) for checkpoint releases. Training requires a local copy of the CHAMP vision-language backbone and the action expert for your hand configuration. The training commands do not download weights.
 
 ### Post-training
 
