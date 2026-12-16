@@ -75,10 +75,6 @@ The Wuji recipe uses FlashAttention 2. Install it after PyTorch with `python -m 
 2. [Prepare demonstrations](docs/post-training.md#demonstrations) with synchronized egocentric RGB, task instructions, robot states, and actions.
 3. [Run post-training](docs/post-training.md#post-training) on a single GPU or a distributed setup. The guide also covers [outputs and resuming a run](docs/post-training.md#outputs-and-resume).
 
-## Acknowledgments
-
-The [action expert](src/champ/expert.py) adapts the ψ₀ architecture from PSI-lab, USC, for CHAMP's routed features and RTC training. Its [upstream notice](licenses/Psi0.txt) and [Apache 2.0 license](licenses/Apache-2.0.txt) are included. The backbone uses Qwen3-VL through Hugging Face Transformers.
-
 ## Citation
 
 ```bibtex
